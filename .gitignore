@@ -1,0 +1,21 @@
+# 數據文件
+data/raw/**/*.csv
+data/raw/**/*.zip
+data/processed/**/*.npz
+data/cache/
+*.pyc
+__pycache__/
+
+# 但保留目錄結構
+!data/raw/**/
+!data/processed/**/
+!data/**/README.md
+
+# 大文件
+*.h5
+*.parquet
+*.db
+
+# 臨時文件
+*.tmp
+*.log
